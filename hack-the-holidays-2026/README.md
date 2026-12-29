@@ -4,7 +4,9 @@ Web exploitation writeups from Peshawar Pentesters' *Hack The Holidays 2026* CTF
 (WebVerse Labs platform). Each challenge spins up a per-user instance; flags are
 `WEBVERSE{...}`.
 
-Player: **kanux_**
+Player: **kanux_** — finished **130th of 1,071 players** from 92 countries (9 solves, 1,375 pts).
+
+![Certificate of participation](certificate.png)
 
 ---
 
